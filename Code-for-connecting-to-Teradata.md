@@ -12,7 +12,7 @@ import password as pw`
 Pandas is a module we use in order to read/write to .txt, .csv, & .xlsx files. It's also used for its read_sql function that allows us to write SQL code in order to grab the specific data we need.
 
 ### Teradata
-The Teradata contains the information we need to connect to a Teradata DB.
+The Teradata contains the information we need to connect to a Teradata DB. For more information on this module, [click here](https://developer.teradata.com/tools/reference/teradata-python-module).
 
 ### Password
 Password is a module created by yourself and saved as a regular .py file to later be called here to import.
