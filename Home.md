@@ -19,4 +19,4 @@ This is an example of the NFL week 1 total yards.
 
 ## Teradata Connection
 An example of pulling data from the Teradata DB and creating a graph out of it.
-https://user-images.githubusercontent.com/41701842/43403996-74902e4c-93e4-11e8-9993-0aa154ec9dc2.png
+![](https://user-images.githubusercontent.com/41701842/43403996-74902e4c-93e4-11e8-9993-0aa154ec9dc2.png)
